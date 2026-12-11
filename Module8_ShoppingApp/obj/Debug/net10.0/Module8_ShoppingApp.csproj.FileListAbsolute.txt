@@ -1,0 +1,15 @@
+C:\Users\madhu\OneDrive\Desktop\Module_Assignment\Module8_ShoppingApp\bin\Debug\net10.0\Module8_ShoppingApp.exe
+C:\Users\madhu\OneDrive\Desktop\Module_Assignment\Module8_ShoppingApp\bin\Debug\net10.0\Module8_ShoppingApp.deps.json
+C:\Users\madhu\OneDrive\Desktop\Module_Assignment\Module8_ShoppingApp\bin\Debug\net10.0\Module8_ShoppingApp.runtimeconfig.json
+C:\Users\madhu\OneDrive\Desktop\Module_Assignment\Module8_ShoppingApp\bin\Debug\net10.0\Module8_ShoppingApp.dll
+C:\Users\madhu\OneDrive\Desktop\Module_Assignment\Module8_ShoppingApp\bin\Debug\net10.0\Module8_ShoppingApp.pdb
+C:\Users\madhu\OneDrive\Desktop\Module_Assignment\Module8_ShoppingApp\obj\Debug\net10.0\Module8_ShoppingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\madhu\OneDrive\Desktop\Module_Assignment\Module8_ShoppingApp\obj\Debug\net10.0\Module8_ShoppingApp.AssemblyInfoInputs.cache
+C:\Users\madhu\OneDrive\Desktop\Module_Assignment\Module8_ShoppingApp\obj\Debug\net10.0\Module8_ShoppingApp.AssemblyInfo.cs
+C:\Users\madhu\OneDrive\Desktop\Module_Assignment\Module8_ShoppingApp\obj\Debug\net10.0\Module8_ShoppingApp.csproj.CoreCompileInputs.cache
+C:\Users\madhu\OneDrive\Desktop\Module_Assignment\Module8_ShoppingApp\obj\Debug\net10.0\Module8_ShoppingApp.dll
+C:\Users\madhu\OneDrive\Desktop\Module_Assignment\Module8_ShoppingApp\obj\Debug\net10.0\refint\Module8_ShoppingApp.dll
+C:\Users\madhu\OneDrive\Desktop\Module_Assignment\Module8_ShoppingApp\obj\Debug\net10.0\Module8_ShoppingApp.pdb
+C:\Users\madhu\OneDrive\Desktop\Module_Assignment\Module8_ShoppingApp\obj\Debug\net10.0\Module8_ShoppingApp.genruntimeconfig.cache
+C:\Users\madhu\OneDrive\Desktop\Module_Assignment\Module8_ShoppingApp\obj\Debug\net10.0\ref\Module8_ShoppingApp.dll
+C:\Users\madhu\OneDrive\Desktop\Module_Assignment\Module8_ShoppingApp\obj\Debug\net10.0\Module8_.8740E19B.Up2Date
